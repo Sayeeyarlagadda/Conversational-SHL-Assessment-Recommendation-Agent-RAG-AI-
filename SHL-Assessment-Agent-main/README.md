@@ -214,11 +214,4 @@ http://127.0.0.1:8000/docs
 
 ---
 
-## 👨‍💻 Author
 
-**Varsh Kolla**
-
-- GitHub: https://github.com/VARSHKOLLA22
-- LinkedIn: https://www.linkedin.com/in/kollavarsh/
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
